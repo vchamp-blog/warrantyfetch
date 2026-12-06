@@ -1,0 +1,7 @@
+# Build output
+/target/
+/dist/
+# Local release packages (publish these on GitHub Releases instead)
+/releases/
+# macOS
+.DS_Store
