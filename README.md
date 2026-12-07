@@ -99,7 +99,7 @@ See the [Installation Guide](docs/INSTALLATION.md#building-from-source) for plat
 ## Author
 
 **Don Horrox**
-🌐 [vChamp](https://vchamp.net) · 🐙 [github.com/vchamp-blog/warrantyfetch](https://github.com/vchamp-blog/warrantyfetch)
+🌐 [vChamp](https://vchamp.net/?utm_source=Github&utm_medium=Referral&utm_campaign=warrantyfetch&utm_content=Repository) · 🐙 [github.com/vchamp-blog/warrantyfetch](https://github.com/vchamp-blog/warrantyfetch)
 
 Developed with **Claude Opus 5.5** (Anthropic).
 

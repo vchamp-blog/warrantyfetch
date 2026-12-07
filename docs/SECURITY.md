@@ -77,4 +77,4 @@ Get-FileHash .\WarrantyFetch-1.0.0-windows-x64.zip -Algorithm SHA256
 
 ## Reporting a vulnerability
 
-Please report security issues **privately** to the maintainer through the contact options at [vchamp.net](https://vchamp.net), rather than opening a public GitHub issue. Include steps to reproduce and the affected version.
+Please report security issues **privately** to the maintainer through the contact options at [vchamp.net](https://vchamp.net/?utm_source=Github&utm_medium=Referral&utm_campaign=warrantyfetch&utm_content=Repository), rather than opening a public GitHub issue. Include steps to reproduce and the affected version.

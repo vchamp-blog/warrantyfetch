@@ -20,6 +20,7 @@ use crate::theme::{self, Palette};
 use crate::{config, creds, export};
 
 pub const APP_NAME: &str = "WarrantyFetch";
+pub const WEBSITE_URL: &str = "https://vchamp.net/?utm_source=Github&utm_medium=Referral&utm_campaign=warrantyfetch&utm_content=Repository";
 pub const REPO_URL: &str = "https://github.com/vchamp-blog/warrantyfetch";
 pub const APP_TAGLINE: &str = "Warranty and service-level lookup for Dell assets";
 const MAX_IMPORT_BYTES: u64 = 10 * 1024 * 1024;
@@ -1083,7 +1084,7 @@ impl WarrantyFetchApp {
                     // Center the two links on the row.
                     let w = 330.0;
                     ui.add_space(((ui.available_width() - w) / 2.0).max(0.0));
-                    ui.hyperlink_to("🌐 vChamp", "https://vchamp.net");
+                    ui.hyperlink_to("🌐 vChamp", WEBSITE_URL);
                     ui.label(RichText::new("·").color(p.text_muted));
                     ui.hyperlink_to("🐙 github.com/vchamp-blog/warrantyfetch", REPO_URL);
                 });
