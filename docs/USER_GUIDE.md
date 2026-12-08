@@ -297,7 +297,7 @@ This is ideal for pivot tables, for example to find every server whose 4 Hour On
 A fixed-width report that's easy to read in any text editor or paste into a ticket or email:
 
 ```text
-WarrantyFetch 1.0.0 - Dell Warranty Report
+WarrantyFetch 1.0.1 - Dell Warranty Report
 Generated: 2026/12/06 09:14:22 -06:00
 Devices:   1
 

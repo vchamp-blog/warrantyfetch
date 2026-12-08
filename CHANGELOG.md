@@ -2,6 +2,12 @@
 
 All notable changes to WarrantyFetch are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-08
+
+### Fixed
+
+- Light mode: the File, Settings and Help menu labels were unreadable while hovered or open. They now use a dark highlight that matches the header. Dark mode is unchanged.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added
@@ -22,4 +28,5 @@ All notable changes to WarrantyFetch are documented here. This project follows [
 - About dialog with version, author and attribution.
 - Native builds for macOS (Apple Silicon), Windows x64 and Linux x86_64 (glibc 2.28+).
 
+[1.0.1]: https://github.com/vchamp-blog/warrantyfetch/releases/tag/v1.0.1
 [1.0.0]: https://github.com/vchamp-blog/warrantyfetch/releases/tag/v1.0.0

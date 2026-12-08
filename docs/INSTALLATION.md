@@ -72,7 +72,7 @@ Enter your login password and click **Always Allow**. You won't be asked again u
 
 **Requirements:** Windows 10 version 1809 or later, Windows 11, or Windows Server 2019 or later (x64).
 
-1. Extract `WarrantyFetch-1.0.0-windows-x64.zip` to a folder of your choice, for example `C:\Program Files\WarrantyFetch` or `%LOCALAPPDATA%\Programs\WarrantyFetch`.
+1. Extract `WarrantyFetch-1.0.1-windows-x64.zip` to a folder of your choice, for example `C:\Program Files\WarrantyFetch` or `%LOCALAPPDATA%\Programs\WarrantyFetch`.
 2. Double-click **WarrantyFetch.exe**.
 3. Optional: right-click `WarrantyFetch.exe` and choose **Pin to Start** or **Send to → Desktop (create shortcut)**.
 
@@ -103,8 +103,8 @@ Credentials are stored in **Windows Credential Manager** under **Windows Credent
 ### Install
 
 ```bash
-tar xzf warrantyfetch-1.0.0-linux-x64.tar.gz
-cd warrantyfetch-1.0.0-linux-x64
+tar xzf warrantyfetch-1.0.1-linux-x64.tar.gz
+cd warrantyfetch-1.0.1-linux-x64
 ./install.sh
 ```
 

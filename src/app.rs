@@ -20,6 +20,8 @@ use crate::theme::{self, Palette};
 use crate::{config, creds, export};
 
 pub const APP_NAME: &str = "WarrantyFetch";
+/// Hover/open fill for header menu buttons in light mode (header is dark).
+const MENU_HIGHLIGHT_LIGHT: Color32 = Color32::from_rgb(0x4D, 0x4D, 0x4D);
 pub const WEBSITE_URL: &str = "https://vchamp.net/?utm_source=Github&utm_medium=Referral&utm_campaign=warrantyfetch&utm_content=Repository";
 pub const REPO_URL: &str = "https://github.com/vchamp-blog/warrantyfetch";
 pub const APP_TAGLINE: &str = "Warranty and service-level lookup for Dell assets";
@@ -464,8 +466,21 @@ impl WarrantyFetchApp {
                     ui.visuals_mut().override_text_color = Some(p.header_text);
                     ui.visuals_mut().widgets.inactive.weak_bg_fill = Color32::TRANSPARENT;
                     ui.visuals_mut().widgets.inactive.bg_stroke = Stroke::NONE;
+                    // Light mode: the header stays dark, so the hovered/open menu
+                    // buttons need a dark fill too (the light theme's near-white
+                    // fill made the white labels unreadable). Dark mode is unchanged.
+                    let popup_visuals = ui.visuals().clone();
+                    if !p.dark {
+                        let w = &mut ui.visuals_mut().widgets;
+                        for state in [&mut w.hovered, &mut w.active, &mut w.open] {
+                            state.bg_fill = MENU_HIGHLIGHT_LIGHT;
+                            state.weak_bg_fill = MENU_HIGHLIGHT_LIGHT;
+                            state.fg_stroke = Stroke::new(1.0, p.header_text);
+                        }
+                    }
                     egui::MenuBar::new().ui(ui, |ui| {
                         ui.menu_button("File", |ui| {
+                            *ui.visuals_mut() = popup_visuals.clone();
                             ui.visuals_mut().override_text_color = Some(p.text);
                             if ui.button("📂  Import tags from file…").clicked() {
                                 ui.close();
@@ -490,6 +505,7 @@ impl WarrantyFetchApp {
                             }
                         });
                         ui.menu_button("Settings", |ui| {
+                            *ui.visuals_mut() = popup_visuals.clone();
                             ui.visuals_mut().override_text_color = Some(p.text);
                             if ui.button("⚙  API credentials…").clicked() {
                                 ui.close();
@@ -497,6 +513,7 @@ impl WarrantyFetchApp {
                             }
                         });
                         ui.menu_button("Help", |ui| {
+                            *ui.visuals_mut() = popup_visuals.clone();
                             ui.visuals_mut().override_text_color = Some(p.text);
                             if ui.button("ℹ  About WarrantyFetch").clicked() {
                                 ui.close();

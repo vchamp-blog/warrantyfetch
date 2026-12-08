@@ -138,7 +138,7 @@ curl -sS -o /dev/null -w "%{http_code}\n" https://apigtwb2c.us.dell.com/auth/oau
 Each line has a UTC timestamp, a level and a message:
 
 ```text
-2026-12-05T14:02:11Z [INFO] WarrantyFetch 1.0.0 starting on macos aarch64
+2026-12-05T14:02:11Z [INFO] WarrantyFetch 1.0.1 starting on macos aarch64
 2026-12-05T14:02:11Z [INFO] Loaded API credentials from the OS keychain
 2026-12-05T14:02:30Z [INFO] Starting lookup for 3 tag(s)
 2026-12-05T14:02:30Z [INFO] Requesting OAuth token from Dell

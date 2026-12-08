@@ -72,7 +72,7 @@ sha256sum -c SHA256SUMS.txt              # Linux
 
 ```powershell
 # PowerShell 7 (Windows)
-Get-FileHash .\WarrantyFetch-1.0.0-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\WarrantyFetch-1.0.1-windows-x64.zip -Algorithm SHA256
 ```
 
 ## Reporting a vulnerability

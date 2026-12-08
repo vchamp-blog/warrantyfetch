@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-0079B8">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.1-0079B8">
   <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-5EB715">
   <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-B7410E">
 </p>
